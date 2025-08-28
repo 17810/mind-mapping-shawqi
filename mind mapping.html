@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Mind Map Wudhu & Tayammum</title>
+<style>
+
+    body{
+  margin:0; font-family:Arial,Helvetica,sans-serif;
+  display:flex; justify-content:center; align-items:center;
+  min-height:100vh;
+  background: 
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("backgroun mind maping.webp") no-repeat center/cover;
+  backdrop-filter: blur(4px);   /* ✨ blur halus */
+}
+
+  :root{
+    --violet:#a78bfa;     /* judul */
+    --sky:#bae6fd;        /* sunnah */
+    --tosca:#5eead4;      /* syarat */
+    --green:#86efac;      /* arti */
+    --sky-strong:#67e8f9; /* tujuan */
+    --tosca-light:#99f6e4;/* hadis */
+  }
+  body{
+    margin:0; font-family:Arial,Helvetica,sans-serif;
+    display:flex; justify-content:center; align-items:center;
+    min-height:100vh; 
+    /* background dengan overlay transparan */
+    background: 
+      linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+      url("backgroun mind maping.webp") no-repeat center/cover;
+  }
+  .stage{ position:relative; width:1000px; height:700px; }
+  svg.wires{ position:absolute; inset:0; z-index:1; pointer-events:none; }
+  .box{
+    position:absolute; width:240px; padding:14px 16px;
+    background:#fff; border-radius:12px;
+    box-shadow:0 8px 18px rgba(70,0,100,0.6); /* shadow ungu gelap */
+    z-index:2; line-height:1.5; font-size:14px;
+  }
+  .judul{ left:380px; top:44px; width:260px; background:var(--violet); color:#fff; text-align:center; font-weight:700;}
+  .arti{ left:40px; top:190px; background:var(--green);}
+  .tujuan{ right:40px; top:190px; background:var(--sky-strong);}
+  .rukun{ left:380px; top:300px; width:260px; background:#c4b5fd;}
+  .syarat{ left:40px; top:392px; background:var(--tosca);}
+  .sunnah{ right:40px; top:392px; background:var(--sky);}
+  .hadis{ left:380px; bottom:40px; width:260px; background:var(--tosca-light);}
+  h2{margin:0;font-size:20px} h3{margin:.2rem 0 .4rem}
+  ul{margin:.4rem 0 .2rem 1.1rem}
+  .wire{
+    fill:none; stroke:#fff; stroke-width:2.25;
+    stroke-dasharray:7 6; stroke-linecap:round; stroke-linejoin:round;
+    marker-end:url(#arrow);
+    opacity:0.8;
+  }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <!-- Garis di belakang -->
+    <svg class="wires" viewBox="0 0 1000 700" preserveAspectRatio="none">
+      <defs>
+        <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
+          <path d="M0,0 L0,12 L12,6 z" fill="#fff"></path>
+        </marker>
+      </defs>
+      <path class="wire" d="M510,120 C360,150 300,170 240,190" />
+      <path class="wire" d="M590,120 C730,150 785,170 860,190" />
+      <path class="wire" d="M520,150 C520,210 520,240 520,290" />
+      <path class="wire" d="M520,420 C520,500 520,540 520,610" />
+      <path class="wire" d="M160,270 C160,320 160,350 160,390" />
+      <path class="wire" d="M840,270 C840,320 840,350 840,390" />
+    </svg>
+
+    <!-- Kotak-kotak -->
+    <div class="box judul"><h2>WUDHU & TAYAMMUM</h2></div>
+    <div class="box arti">
+      <h3>Arti</h3>
+      Wudhu = menyucikan tubuh dengan air.<br>
+      Tayammum = bersuci dengan debu saat tidak ada air.
+    </div>
+    <div class="box tujuan">
+      <h3>Tujuan</h3>
+      Mensucikan anggota badan tertentu dari hadas kecil agar ibadah sah.
+    </div>
+    <div class="box rukun">
+      <h3>Rukun</h3>
+      <ul><li>Basuh wajah</li><li>Basuh tangan</li><li>Usap kepala</li><li>Basuh kaki</li><li>Tertib</li></ul>
+    </div>
+    <div class="box syarat">
+      <h3>Syarat</h3>
+      <ul><li>Islam, berakal</li><li>Niat</li><li>Air suci</li><li>Tidak ada penghalang</li></ul>
+    </div>
+    <div class="box sunnah">
+      <h3>Sunnah</h3>
+      <ul><li>Basmallah</li><li>Kumur</li><li>Basuh hidung</li><li>Usap telinga</li></ul>
+    </div>
+    <div class="box hadis">
+      <h3>Hadis</h3>
+      “Bersuci itu separuh dari iman.” (HR. Muslim)
+    </div>
+  </div>
+</body>
+</html>
